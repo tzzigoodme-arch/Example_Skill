@@ -1,2 +1,3 @@
 # Example_Skill
 用来存放各种Skill
+该仓主要用来给Harness提供丰富的Skill，让自己的工作效率提高，满足个人要求
